@@ -1,0 +1,23 @@
+Проверка 17.12.2026
+Использован сохранённый демонстрационный JAR (не Maven-артефакт).
+$ java -jar demo/sort-visualizer-1.0.0.jar --self-test
+SELF-TEST OK: 18 checks
+$ java -jar demo/sort-visualizer-1.0.0.jar --demo BUBBLE 4 1 3 2
+BUBBLE input: [4, 1, 3, 2]
+frame 1: [1, 4, 3, 2]
+frame 2: [1, 3, 4, 2]
+frame 3: [1, 3, 2, 4]
+frame 4: [1, 2, 3, 4]
+result: [1, 2, 3, 4]
+$ java -jar demo/sort-visualizer-1.0.0.jar --demo QUICK 4 1 3 2
+QUICK input: [4, 1, 3, 2]
+frame 1: [1, 4, 3, 2]
+frame 2: [1, 2, 3, 4]
+result: [1, 2, 3, 4]
+$ java -jar demo/sort-visualizer-1.0.0.jar --demo MERGE -2 7 0
+MERGE input: [-2, 7, 0]
+frame 1: [-2, 0, 7]
+result: [-2, 0, 7]
+$ java -jar demo/sort-visualizer-1.0.0.jar --help
+--gui | --self-test | --demo [BUBBLE|QUICK|MERGE] [integers...]
+Maven, компилятор JDK и Docker отсутствуют в текущей среде. Новые JUnit-тесты и Dockerfile необходимо проверить по README.
